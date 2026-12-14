@@ -2,9 +2,15 @@
 
 Genera conceptos, ganchos, guiones, storyboards y textos de publicación para Atenas Style Shop. El historial sirve para retomar ideas y reducir la repetición de enfoques.
 
-## Vista del producto
+## Vista previa
 
-Captura sugerida para el repositorio: formulario y storyboard de una propuesta generada en modo demo con una idea ficticia. El flujo siguiente muestra qué ocurre al enviar el formulario.
+![Atenas Copiloto — Generador de contenido con datos de ejemplo](vista-previa.svg)
+
+Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+
+[Ver proyecto en línea](https://atenas-copiloto.vercel.app)
+
+## Arquitectura
 
 ```mermaid
 flowchart LR
