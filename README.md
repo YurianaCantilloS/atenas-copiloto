@@ -4,9 +4,9 @@ Genera conceptos, ganchos, guiones, storyboards y textos de publicación para At
 
 ## Vista previa
 
-![Atenas Copiloto — Generador de contenido con datos de ejemplo](vista-previa.svg)
+![Formulario real de Atenas Copiloto para generar ideas de contenido](vista-real.png)
 
-Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+Captura de la interfaz en ejecución.
 
 [Ver proyecto en línea](https://atenas-copiloto.vercel.app)
 
